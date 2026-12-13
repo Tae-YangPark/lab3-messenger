@@ -5,6 +5,14 @@ Open Source Project Lab3 - GUI Messenger
 [Lab3 개인 실습 6번](https://github.com/Tae-YangPark/lab3/tree/121b80089abc63581ff62eec89a2c5fd4f997559/06_multi_client_chat)의
 TCP 연결, 송신, 접속별 pthread와 종료 처리를 바탕으로 방별 채팅과 파일 전송을 추가했습니다.
 
+## 8조 역할 분담 계획
+
+| GitHub | 담당 업무 |
+| --- | --- |
+| [@Tae-YangPark](https://github.com/Tae-YangPark) (팀장) | 전체 설계, 서버 및 GTK4 클라이언트 구현, 통합 및 저장소 관리 |
+| [@wnwoghd](https://github.com/wnwoghd) | 다중 사용자 채팅, 채팅방 간 메시지 분리, 중복 닉네임 및 재접속 검증 |
+| [@jisunghaha](https://github.com/jisunghaha) | 파일 송수신 및 무결성 검증, 파일 선택·저장 화면의 사용성 검토 |
+
 ## Ubuntu 24.04
 
 저장소 최상위에서 실행합니다.
